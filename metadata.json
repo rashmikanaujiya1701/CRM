@@ -1,0 +1,6 @@
+{
+  "name": "OmniSync Cloud CRM",
+  "description": "Enterprise cloud-native CRM dashboard with real-time data sync, RBAC, PostgreSQL connector, multi-currency invoicing, MFA security, encrypted backups, ERP integrations, and developer API console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
